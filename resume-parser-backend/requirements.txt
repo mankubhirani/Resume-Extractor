@@ -1,0 +1,8 @@
+flask
+flask-cors
+pytesseract
+mysql-connector-python
+pdfplumber
+python-docx
+Pillow
+pandas
